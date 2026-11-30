@@ -557,7 +557,7 @@ Every key, explained: [config.yml](https://celestis.dev/plugins/xlogin/wiki/conf
 
 ### Web dashboard
 
-XLogin adds accounts, sessions and statistics to XCore's dashboard, with password reset (you type the new password), 2FA removal, session invalidation and account deletion, applied live from the browser.
+XLogin adds accounts, sessions, statistics and the editor of its `config.yml` to XCore's dashboard, with password reset (you type the new password), 2FA removal, session invalidation and account deletion, applied live from the browser.
 
 <details>
 <summary><b>Dashboard permissions</b></summary>

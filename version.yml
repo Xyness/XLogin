@@ -1,15 +1,9 @@
 # Version
-version: 2.0
+version: 2.1
 
 # Update date
-date: 21/11/2026
+date: 30/11/2026
 
 # Update notes
 update-notes:
-- "Real plugin now, update XCore to 2.0 first"
-- "If XLogin or XCore can't start, nobody gets in"
-- "Premium players aren't asked to register anymore when Mojang is down"
-- "Fixed fake premium and Bedrock logins"
-- "Changing your password, email or 2FA asks for your password"
-- "Added /xlogin logout"
-- "Lots of captcha, 2FA and session fixes"
+- "New Configuration page in the dashboard, to edit config.yml from the browser"
