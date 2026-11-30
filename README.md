@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://builtbybit.com/resources/xlogin.103391/"><img src="https://img.shields.io/badge/version-2.0-6d9dd8?style=flat-square&labelColor=24292f" alt="Version 2.0"></a>
+  <a href="https://builtbybit.com/resources/xlogin.103391/"><img src="https://img.shields.io/badge/version-2.1-6d9dd8?style=flat-square&labelColor=24292f" alt="Version 2.1"></a>
   <img src="https://img.shields.io/badge/Paper-1.21.1%2B-57606a?style=flat-square&labelColor=24292f" alt="Paper 1.21.1+">
   <img src="https://img.shields.io/badge/Folia-supported-57606a?style=flat-square&labelColor=24292f" alt="Folia supported">
   <img src="https://img.shields.io/badge/Java-21%2B-57606a?style=flat-square&labelColor=24292f" alt="Java 21+">
@@ -248,7 +248,7 @@ The full guides: [Migrating from AuthMe](https://celestis.dev/plugins/xlogin/wik
 
 ## Quick start
 
-1. **Install [XCore 2.0](https://github.com/Xyness/XCore)**, the free framework XLogin runs on, and keep `online-mode=false` in `server.properties`: XLogin is the authentication of an offline-mode server.
+1. **Install [XCore](https://github.com/Xyness/XCore) 2.0 or newer**, the free framework XLogin runs on, and keep `online-mode=false` in `server.properties`: XLogin is the authentication of an offline-mode server.
 2. **Put `XLogin.jar` in `plugins/`**, next to XCore. On a network, the same jar goes on the proxy as well: see [On a network](#on-a-network).
 3. **Start the server.** XLogin writes `config.yml`, its languages and `passwords.txt` to `plugins/XLogin/` and creates its tables. New players are asked to `/register`, returning ones to `/login`. Edit `config.yml`, then run `/xlogin reload`.
 
@@ -262,7 +262,7 @@ The full guides: [Migrating from AuthMe](https://celestis.dev/plugins/xlogin/wik
 ### Upgrading from 1.x
 
 > [!WARNING]
-> Never run XLogin 2.0 on XCore 1.x. It does not load there, and XCore 1.x does not close the server in its place: players would get in with no authentication at all. Update XCore to 2.0 in the same stop as XLogin, XCore first.
+> Never run XLogin 2.x on XCore 1.x. It does not load there, and XCore 1.x does not close the server in its place: players would get in with no authentication at all. Update XCore to its latest 2.x in the same stop as XLogin, XCore first.
 
 XLogin used to live inside XCore as an addon. Since 2.0 it is a Paper plugin of its own: put its jar in `plugins/`, take the old one out of `plugins/XCore/addons/`, and update XCore in the same stop. On its first start XLogin moves its folder by itself, settings included:
 
