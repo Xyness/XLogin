@@ -1,9 +1,9 @@
 # Version
-version: 2.1
+version: 2.1.1
 
 # Update date
-date: 30/11/2026
+date: 01/12/2026
 
 # Update notes
 update-notes:
-- "New Configuration page in the dashboard, to edit config.yml from the browser"
+- "Added optional login/register dialogs (Paper 1.21.7+): password entry in a pop-up, a \"Forgot password?\" button that runs e-mail recovery, an optional or required e-mail field at registration, and a two-factor code dialog (new 'dialogs' section in config.yml)."
