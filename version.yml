@@ -1,9 +1,11 @@
 # Version
-version: 2.1.1
+version: 2.1.2
 
 # Update date
-date: 01/12/2026
+date: 11/12/2026
 
 # Update notes
 update-notes:
-- "Added optional login/register dialogs (Paper 1.21.7+): password entry in a pop-up, a \"Forgot password?\" button that runs e-mail recovery, an optional or required e-mail field at registration, and a two-factor code dialog (new 'dialogs' section in config.yml)."
+- "Runs on Minecraft 26.4"
+- "Passwords typed in chat before logging in no longer reach other plugins"
+- "Premium names stay protected even when the premium check cannot run"
